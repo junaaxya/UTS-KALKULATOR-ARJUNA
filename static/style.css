@@ -1,0 +1,70 @@
+body {
+    font-family: 'Courier New', Courier, monospace; /* Font ala coding */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #1e1e2e;
+    margin: 0;
+}
+
+.calculator {
+    border: 2px solid #444;
+    border-radius: 10px;
+    background-color: #2b2b3b;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+.calculator-screen {
+    width: 100%;
+    height: 60px;
+    background-color: #000;
+    color: #0f0; /* Warna hijau ala hacker */
+    font-size: 2rem;
+    text-align: right;
+    border: none;
+    padding: 10px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    border-radius: 5px;
+}
+
+.calculator-keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+}
+
+button {
+    height: 50px;
+    border-radius: 5px;
+    border: none;
+    background-color: #444;
+    color: white;
+    font-size: 1.2rem;
+    cursor: pointer;
+    /* Efek tekan tombol */
+    box-shadow: 0 3px #222; 
+}
+
+button:active {
+    box-shadow: 0 0 #222;
+    transform: translateY(3px);
+}
+
+.operator {
+    background-color: #ff9f43;
+    color: #fff;
+}
+
+.equal-sign {
+    background-color: #2ecc71;
+    grid-column: span 2; /* Memanjang 2 kolom */
+    width: 100%;
+}
+
+.all-clear {
+    background-color: #ff6b6b;
+}
